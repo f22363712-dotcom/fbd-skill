@@ -9,6 +9,7 @@
     {"name": "postmortem-note", "source": "postmortem-note"},
     {"name": "repo-steward", "source": "repo-steward"},
     {"name": "human-elite-english", "source": "human-elite-english"},
+    {"name": "article", "source": "article"},
     {"name": "project-challenge-lab", "source": "project-challenge-lab"},
     {"name": "gate", "source": "gate"},
     {"name": "hackathon-practice", "source": "hackathon-practice"},

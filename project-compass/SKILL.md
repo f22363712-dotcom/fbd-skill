@@ -52,6 +52,7 @@ Use this decision table:
 
 **Document & organize:**
 - Needs a requirements doc, project brief, report seed, or structured summary → `to-prd`
+- Needs a long-form article or blog post workflow, especially when discussion, outline, draft, and TDD checks are required → `article`
 - Has a PRD or design and wants structured dev tasks → `to-issues`
 - Fixed a complex bug and wants a structured postmortem / 复盘笔记 → `postmortem-note`
 

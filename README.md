@@ -38,6 +38,7 @@ project-compass (Router) — identifies the stage and routes to the right skill
 | [postmortem-note](postmortem-note/SKILL.md) | Structured postmortem notes — turns non-trivial fixes into searchable knowledge |
 | [repo-steward](repo-steward/SKILL.md) | Quiet repository steward — reconstructs decisions, surfaces contradictions, and asks only decision-changing questions |
 | [human-elite-english](human-elite-english/SKILL.md) | English writing and audit workflow — combines human voice, restrained expertise, nine-gate style TDD, and a deterministic checker |
+| [article](article/SKILL.md) | Automatic article-writing workflow — turns materials into discussion, outline, draft, TDD checks, template cleanup, and final delivery |
 | [project-challenge-lab](project-challenge-lab/SKILL.md) | Evidence-first project challenger — compares a candidate with a controlled baseline, then turns a supported winner into a personalized first slice |
 | [gate](gate/SKILL.md) | Agent-output judgment gate — converts any delivery into a list of decisions a human must actually make, ranks them by blast radius, and reclaims decision provenance |
 | [hackathon-practice](hackathon-practice/SKILL.md) | Online hackathon operating standard — turns event research, topic choice, time gates, continuity, delivery, and retrospectives into evidence-led practice |
@@ -89,6 +90,7 @@ Invoke skills via slash commands in Claude Code:
 - `/postmortem-note` — write a postmortem after a complex fix
 - `/repo-steward` — review repository history, evidence, and stop/continue signals
 - `/human-elite-english` — draft or audit publish-ready English copy
+- `/article` — write an article or blog post with discussion-first drafting and TDD checks
 - `/project-challenge-lab` — challenge a project direction, run a controlled comparison, and define a supported first slice
 - `/hackathon-practice` — prepare, run, or retrospect an online hackathon with evidence and time gates
 - `/memory-dreaming` — initialize project file-system memory or run Dreaming consolidation (prune, merge, promote)

@@ -24,6 +24,10 @@
     "expected_route": "skill-review"
   },
   {
+    "request": "I need to turn these notes into a blog post, but discuss the angle before drafting.",
+    "expected_route": "article"
+  },
+  {
     "request": "Help me deeply read and internalize this paper.",
     "expected_route": "actor-reader"
   },

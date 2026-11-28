@@ -37,6 +37,7 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
 | [postmortem-note](../postmortem-note/SKILL.md) | 故障修复复盘笔记 — 将非平凡修复沉淀为可检索的知识资产 |
 | [repo-steward](../repo-steward/SKILL.md) | 安静的仓库管家 — 重建决策历史、发现矛盾，只提出会改变行动的问题 |
 | [human-elite-english](../human-elite-english/SKILL.md) | 英文文案写作与审核 — 用九项 TDD 和确定性脚本检查真人感、专业判断与发布适配性 |
+| [article](../article/SKILL.md) | 文章写作工作流 — 从素材、讨论、大纲、草稿到 TDD 检查与最终成品 |
 | [project-challenge-lab](../project-challenge-lab/SKILL.md) | 项目质疑实验室 — 用基线和匿名评审检验候选方法，再把有证据的结果拆成个性化首段制作 |
 | [gate](../gate/SKILL.md) | 交付闸门 — 把 agent 的产出翻译成必须由人拍板的决定清单，按出局杀伤力排序，并回收决定的历史来源 |
 | [recall-loop](../recall-loop/SKILL.md) | 检索式学习闭环 — 间隔重复排期、苏格拉底追问与限时模拟考；只出题，绝不生成总结 |
