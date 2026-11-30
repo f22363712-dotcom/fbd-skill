@@ -68,6 +68,19 @@ python scripts/install_skills.py --skills project-compass,repo-steward
 
 `project-compass` 还包含 15 个外部路由目标，它们没有随仓库提供。目标未安装时，路由器会明确报告依赖缺失并给出替代选项。准确清单保存在 [`skill_catalog.json`](../skill_catalog.json)。
 
+## 全局规则包（`rules/` — 非 Skill 的跨任务常驻总则）
+
+与按需触发的 Skill 不同，[`rules/`](../rules/README.md) 提供一份精简（`< 4 KB`）的跨任务工程底线，专门治“不调研就拍脑袋、前端一笔带过、卡壳原地死磕不换思路”：
+
+通过注释起止标记安全合并安装（绝不覆盖你原有的个人配置，支持幂等升级和 `--uninstall` 干净卸载）：
+
+```bash
+python scripts/install_rules.py --client claude        # ~/.claude/CLAUDE.md
+python scripts/install_rules.py --client claude-rules  # ~/.claude/rules/fbd-agent-constitution.md
+python scripts/install_rules.py --client gemini        # ~/.gemini/GEMINI.md
+python scripts/install_rules.py --client agents        # ./AGENTS.md
+```
+
 ## 使用
 
 在 Claude Code 中通过斜杠命令调用各技能：
@@ -88,7 +101,8 @@ python scripts/install_skills.py --skills project-compass,repo-steward
 ```
 fbd-skill/
 ├── skill_catalog.json         # 内置技能与外部路由目标
-├── scripts/                   # 集合安装器和检查器
+├── rules/                     # 可跨端安装的常驻工程总则（中/英，非 Skill）
+├── scripts/                   # 技能与规则安装器及目录检查器
 ├── tests/                     # 目录和安装检查
 ├── docs/
 │   └── README_CN.md           # 中文文档

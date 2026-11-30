@@ -333,6 +333,10 @@ project-compass      → 路由导航，识别当前阶段
 - `README.md` — 英文说明（GitHub 首页默认渲染）
 - `docs/README_CN.md` — 中文版说明
 
+## 全局常驻规则层（`rules/`）
+
+与按需激活的 Skill 互补，仓库另提供非 Skill 的轻量化常驻工程总则（`rules/agent-engineering-constitution.md` 及英文版），通过 `scripts/install_rules.py` 以起止注释标记安全同步到 `CLAUDE.md`、`~/.claude/rules/`、`GEMINI.md` 或项目 `AGENTS.md`，将跨任务通用底线（先调研、前端同权对齐、3 次诊断重试后强制换路、单点回退与薄宪法上限）与各项目脚本硬门禁配合落地。
+
 ## 版本历史
 
 - **1.4.0** — 新增 project-challenge-lab，并接通受控项目实验路由

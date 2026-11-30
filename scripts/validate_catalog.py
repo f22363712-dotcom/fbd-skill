@@ -56,6 +56,41 @@ def validate_markdown_links(path: Path) -> list[str]:
     return errors
 
 
+def validate_rules() -> list[str]:
+    """Validate bundled portable global engineering rules and privacy hygiene."""
+    errors: list[str] = []
+    rules_dir = REPO_ROOT / "rules"
+    required = [
+        rules_dir / "README.md",
+        rules_dir / "agent-engineering-constitution.md",
+        rules_dir / "agent-engineering-constitution.en.md",
+    ]
+    for path in required:
+        if not path.is_file() or not path.read_text(encoding="utf-8-sig").strip():
+            errors.append(f"missing or empty rule file: {path}")
+
+    for path in required[1:]:
+        if path.is_file() and len(path.read_bytes()) > 6000:
+            errors.append(f"{path}: constitution exceeds 6000 bytes ({len(path.read_bytes())})")
+
+    forbidden_private = (
+        "gemini.google.com/u/",
+        "lamngadilawar",
+        "C:\\Users\\",
+        "D:\\AI漫剧工作室",
+    )
+    for md_path in sorted(rules_dir.glob("*.md")):
+        content = md_path.read_text(encoding="utf-8-sig")
+        for token in forbidden_private:
+            if token in content:
+                errors.append(f"{md_path}: contains private token: {token}")
+
+    readme = rules_dir / "README.md"
+    if readme.is_file():
+        errors.extend(validate_markdown_links(readme))
+    return errors
+
+
 def validate_catalog() -> list[str]:
     errors: list[str] = []
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
@@ -114,6 +149,7 @@ def validate_catalog() -> list[str]:
         for phrase in phrases:
             if phrase in text:
                 errors.append(f"{path}: stale skill-review dimension count: {phrase}")
+    errors.extend(validate_rules())
     return errors
 
 

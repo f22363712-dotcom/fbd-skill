@@ -78,6 +78,20 @@ python scripts/install_skills.py --skills project-compass,repo-steward
 
 `project-compass` contains routes to 15 external skills that are not bundled here. When a target is unavailable it reports the missing dependency and offers a fallback; see [skill_catalog.json](skill_catalog.json) for the exact split.
 
+## Global Rules (`rules/` — Non-Skill Always-On Constitution)
+
+Unlike on-demand skills, [`rules/`](rules/README.md) provides a slim (`< 4 KB`) cross-task engineering constitution (research-first verification, full-detail frontend specs, 3-try diagnostic retry with forced approach pivot, single-node rollback, file handoffs, and plain-language UIs).
+
+Install safely via fenced comment markers (preserves your existing private rules, idempotent updates, clean `--uninstall`):
+
+```bash
+python scripts/install_rules.py --client claude        # ~/.claude/CLAUDE.md
+python scripts/install_rules.py --client claude-rules  # ~/.claude/rules/fbd-agent-constitution.md
+python scripts/install_rules.py --client gemini        # ~/.gemini/GEMINI.md
+python scripts/install_rules.py --client agents        # ./AGENTS.md
+python scripts/install_rules.py --client claude --lang en
+```
+
 ## Usage
 
 Invoke skills via slash commands in Claude Code:
@@ -100,7 +114,8 @@ Invoke skills via slash commands in Claude Code:
 ```
 fbd-skill/
 ├── skill_catalog.json         # bundled skills and external route targets
-├── scripts/                   # collection installer and validator
+├── rules/                     # portable always-on engineering constitution (zh/en)
+├── scripts/                   # skill & rule installers and catalog validator
 ├── tests/                     # catalog and installer checks
 ├── docs/
 │   └── README_CN.md           # Chinese documentation
