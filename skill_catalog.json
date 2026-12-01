@@ -15,7 +15,9 @@
     {"name": "hackathon-practice", "source": "hackathon-practice"},
     {"name": "recall-loop", "source": "recall-loop"},
     {"name": "memory-dreaming", "source": "memory-dreaming"},
-    {"name": "deep-research", "source": "deep-research"}
+    {"name": "deep-research", "source": "deep-research"},
+    {"name": "ui-taste-elevation", "source": "ui-taste-elevation"},
+    {"name": "code-video-generator", "source": "code-video-generator"}
   ],
   "external_route_targets": [
     "autonomous-agent",

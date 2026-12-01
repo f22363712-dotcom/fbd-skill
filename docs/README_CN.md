@@ -23,6 +23,8 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
     ├── recall-loop        — 检索练习 + 间隔重复 + 限时模拟考
     ├── memory-dreaming    — 文件系统渐进式活记忆 + 带外 Dreaming 整理与晋升
     ├── deep-research      — 多平台并发深度调研编排器（Agent-Reach + 轻量侦察兵）
+    ├── ui-taste-elevation — UI 审美品位基础规范（MIT 入门版；多主题与盲审 Pro 版见 SkillPay）
+    ├── code-video-generator — 代码驱动动态视频基础规范（MIT 入门版；完整 60fps 母带模板 Pro 版见 SkillPay）
     └── ...                — 路由到外部技能（grill-me、tdd、diagnose 等）
 ```
 
@@ -44,6 +46,8 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
 | [recall-loop](../recall-loop/SKILL.md) | 检索式学习闭环 — 间隔重复排期、苏格拉底追问与限时模拟考；只出题，绝不生成总结 |
 | [memory-dreaming](../memory-dreaming/SKILL.md) | 文件系统渐进式记忆与带外整理 — 维护按需读取的项目活记忆，定期去腐烂并将高频踩坑晋升为代码门禁或技能 |
 | [deep-research](../deep-research/SKILL.md) | 多平台深度调研编排器 — 高思考拆解子维度，并发调度轻量侦察兵深读网页与社媒，交叉验真并输出结构化报告 |
+| [ui-taste-elevation](../ui-taste-elevation/SKILL.md) | UI 审美品位基础规范 — CRAP 四大原则、8pt 留白语法与去 AI 味基础约束（Pro 版含多主题 Token 与盲审门禁） |
+| [code-video-generator](../code-video-generator/SKILL.md) | 代码驱动型视频基础规范 — 单文件 HTML5 Canvas 零 GC 与帧率解耦动画架构（Pro 版含可导出 60fps 母带模板） |
 
 ## 安装
 
@@ -98,6 +102,8 @@ python scripts/install_rules.py --client agents        # ./AGENTS.md
 - `/project-challenge-lab` — 质疑项目方向，做受控对照，再决定个性化首段制作
 - `/memory-dreaming` — 初始化项目渐进式活记忆或执行带外 Dreaming 整理（晋升/新增/合并/去腐烂）
 - `/deep-research` — 多平台并发深度调研（高思考拆解 + flash 侦察兵深读 + 交叉验真 + 结构化报告）
+- `/ui-taste-elevation` — 按 CRAP 与 8pt 栅格基础规范审查或重构前端 UI
+- `/code-video-generator` — 按零 GC 与帧率解耦规范生成单文件 HTML5 动态视频
 
 ## 项目结构
 

@@ -24,6 +24,8 @@ project-compass (Router) — identifies the stage and routes to the right skill
     ├── recall-loop        — retrieval practice + spaced repetition + timed mock exams
     ├── memory-dreaming    — file-system progressive memory + out-of-band Dreaming consolidation
     ├── deep-research      — multi-platform deep research orchestrator (Agent-Reach + flash scouts)
+    ├── ui-taste-elevation — starter CRAP + 8pt UI taste guide (Pro on SkillPay)
+    ├── code-video-generator — starter code-driven 60fps HTML5 motion spec (Pro on SkillPay)
     └── ...                — routes to external skills (grill-me, tdd, diagnose, etc.)
 ```
 
@@ -46,6 +48,8 @@ project-compass (Router) — identifies the stage and routes to the right skill
 | [recall-loop](recall-loop/SKILL.md) | Retrieval-practice loop — spaced repetition scheduling, Socratic questioning, and timed mock exams; the AI quizzes, never summarizes |
 | [memory-dreaming](memory-dreaming/SKILL.md) | File-system progressive memory & Dreaming GC — maintains lean on-demand project memory and promotes recurring pitfalls into code gates or skills |
 | [deep-research](deep-research/SKILL.md) | Multi-platform deep research orchestrator — splits queries, runs parallel flash/Hydrogen scouts with mandatory deep reading, cross-verifies gaps, and delivers structured reports |
+| [ui-taste-elevation](ui-taste-elevation/SKILL.md) | Starter UI taste guide — applies CRAP principles, 8pt spacing rhythm, and AI-slop cleanup (Pro themes & blind Critic on SkillPay) |
+| [code-video-generator](code-video-generator/SKILL.md) | Starter code-driven motion spec — deterministic single-file HTML5 Canvas animations with delta-time & zero-GC rules (Pro 60fps HTML master on SkillPay) |
 
 ## Installation
 
@@ -111,6 +115,8 @@ Invoke skills via slash commands in Claude Code:
 - `/hackathon-practice` — prepare, run, or retrospect an online hackathon with evidence and time gates
 - `/memory-dreaming` — initialize project file-system memory or run Dreaming consolidation (prune, merge, promote)
 - `/deep-research` — orchestrate multi-platform deep research with concurrent flash/Hydrogen scouts and structured reports
+- `/ui-taste-elevation` — elevate UI visual hierarchy using CRAP and 8pt grid starter rules
+- `/code-video-generator` — build deterministic single-file HTML5 Canvas motion graphics
 
 ## Project Structure
 

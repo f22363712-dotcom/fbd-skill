@@ -59,6 +59,10 @@ Use this decision table:
 **Research & investigate:**
 - Needs multi-platform deep research, cross-source verification, or a structured investigation report across public web and social/video channels → `deep-research`
 
+**Design & media:**
+- Needs UI visual taste elevation, CRAP spatial hierarchy, 8pt spacing, or AI-slop cleanup → `ui-taste-elevation`
+- Needs deterministic single-file HTML5 Canvas/WebGL product promo videos without diffusion video models → `code-video-generator`
+
 **Judge & gate:**
 - An agent just delivered code, a diff, docs, an audit, or a plan, and the user needs to decide what to trust, what to disclose, or whether to stop → `gate`
 
@@ -144,6 +148,8 @@ Examples of non-matching requests: tiny one-line edits, asking about tooling unr
 - "这段代码能跑但架构太烂了，帮我重构。" → `improve-codebase-architecture`
 - "进入 Dreaming 整理一下项目的记忆库，清理过时规则并把高频踩坑晋升成脚本检查。" → `memory-dreaming`
 - "帮我全网深度调研一下这个技术方案，汇总官网、GitHub 和社区口碑。" → `deep-research`
+- "这个页面 AI 味太重了，帮我按 CRAP 和 8pt 栅格重构一下视觉层级。" → `ui-taste-elevation`
+- "帮我用单文件 HTML5 Canvas 做一个 60fps 的产品宣传片动效。" → `code-video-generator`
 
 ## Guardrails
 
