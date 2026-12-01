@@ -56,6 +56,9 @@ Use this decision table:
 - Has a PRD or design and wants structured dev tasks → `to-issues`
 - Fixed a complex bug and wants a structured postmortem / 复盘笔记 → `postmortem-note`
 
+**Research & investigate:**
+- Needs multi-platform deep research, cross-source verification, or a structured investigation report across public web and social/video channels → `deep-research`
+
 **Judge & gate:**
 - An agent just delivered code, a diff, docs, an audit, or a plan, and the user needs to decide what to trust, what to disclose, or whether to stop → `gate`
 
@@ -140,6 +143,7 @@ Examples of non-matching requests: tiny one-line edits, asking about tooling unr
 - "我要参加线上黑客松，帮我控制选题、时间和提交风险。" → `hackathon-practice`
 - "这段代码能跑但架构太烂了，帮我重构。" → `improve-codebase-architecture`
 - "进入 Dreaming 整理一下项目的记忆库，清理过时规则并把高频踩坑晋升成脚本检查。" → `memory-dreaming`
+- "帮我全网深度调研一下这个技术方案，汇总官网、GitHub 和社区口碑。" → `deep-research`
 
 ## Guardrails
 

@@ -14,7 +14,8 @@
     {"name": "gate", "source": "gate"},
     {"name": "hackathon-practice", "source": "hackathon-practice"},
     {"name": "recall-loop", "source": "recall-loop"},
-    {"name": "memory-dreaming", "source": "memory-dreaming"}
+    {"name": "memory-dreaming", "source": "memory-dreaming"},
+    {"name": "deep-research", "source": "deep-research"}
   ],
   "external_route_targets": [
     "autonomous-agent",

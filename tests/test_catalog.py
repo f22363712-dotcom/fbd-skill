@@ -11,11 +11,11 @@ class CatalogTests(unittest.TestCase):
     def test_catalog_is_consistent(self):
         self.assertEqual(validate_catalog(), [])
 
-    def test_install_plan_contains_fourteen_distinct_skills(self):
+    def test_install_plan_contains_fifteen_distinct_skills(self):
         with tempfile.TemporaryDirectory() as directory:
             plan = build_install_plan(Path(directory))
         names = [name for name, _, _ in plan]
-        self.assertEqual(len(names), 14)
+        self.assertEqual(len(names), 15)
         self.assertEqual(len(names), len(set(names)))
         self.assertIn("project-compass", names)
         self.assertIn("repo-steward", names)
@@ -24,10 +24,11 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("hackathon-practice", names)
         self.assertIn("recall-loop", names)
         self.assertIn("memory-dreaming", names)
+        self.assertIn("deep-research", names)
         for _, source, _ in plan:
             self.assertTrue((source / "SKILL.md").is_file())
 
-    def test_installer_copies_fourteen_discoverable_skills(self):
+    def test_installer_copies_fifteen_discoverable_skills(self):
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "skills"
             plan = build_install_plan(target)
@@ -52,6 +53,7 @@ class CatalogTests(unittest.TestCase):
                     "hackathon-practice",
                     "recall-loop",
                     "memory-dreaming",
+                    "deep-research",
                 ]
             ),
         )

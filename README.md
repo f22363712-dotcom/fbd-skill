@@ -23,6 +23,7 @@ project-compass (Router) — identifies the stage and routes to the right skill
     ├── hackathon-practice — online hackathon evidence-delivery operating standard
     ├── recall-loop        — retrieval practice + spaced repetition + timed mock exams
     ├── memory-dreaming    — file-system progressive memory + out-of-band Dreaming consolidation
+    ├── deep-research      — multi-platform deep research orchestrator (Agent-Reach + flash scouts)
     └── ...                — routes to external skills (grill-me, tdd, diagnose, etc.)
 ```
 
@@ -44,6 +45,7 @@ project-compass (Router) — identifies the stage and routes to the right skill
 | [hackathon-practice](hackathon-practice/SKILL.md) | Online hackathon operating standard — turns event research, topic choice, time gates, continuity, delivery, and retrospectives into evidence-led practice |
 | [recall-loop](recall-loop/SKILL.md) | Retrieval-practice loop — spaced repetition scheduling, Socratic questioning, and timed mock exams; the AI quizzes, never summarizes |
 | [memory-dreaming](memory-dreaming/SKILL.md) | File-system progressive memory & Dreaming GC — maintains lean on-demand project memory and promotes recurring pitfalls into code gates or skills |
+| [deep-research](deep-research/SKILL.md) | Multi-platform deep research orchestrator — splits queries, runs parallel flash/Hydrogen scouts with mandatory deep reading, cross-verifies gaps, and delivers structured reports |
 
 ## Installation
 
@@ -108,6 +110,7 @@ Invoke skills via slash commands in Claude Code:
 - `/project-challenge-lab` — challenge a project direction, run a controlled comparison, and define a supported first slice
 - `/hackathon-practice` — prepare, run, or retrospect an online hackathon with evidence and time gates
 - `/memory-dreaming` — initialize project file-system memory or run Dreaming consolidation (prune, merge, promote)
+- `/deep-research` — orchestrate multi-platform deep research with concurrent flash/Hydrogen scouts and structured reports
 
 ## Project Structure
 
