@@ -77,6 +77,7 @@ Use this decision table:
 - New or existing repo needs a CLAUDE.md scaffold → `init`
 - Needs a repeatable SOP for a multi-step workflow → `sop-creator`
 - Wants to initialize project file-system progressive memory or run out-of-band Dreaming memory consolidation (prune stale notes, merge, promote pitfalls into code/skills) → `memory-dreaming`
+- Needs Windows native desktop GUI automation (UIA control tree, WinRT OCR vision, or millisecond local fast-loop MCP for WeChat/Office/Electron apps) → `computer-use-lite`
 
 **Refactor & improve:**
 - Has working code but architecture or design quality needs improvement → `improve-codebase-architecture`
@@ -150,6 +151,7 @@ Examples of non-matching requests: tiny one-line edits, asking about tooling unr
 - "帮我全网深度调研一下这个技术方案，汇总官网、GitHub 和社区口碑。" → `deep-research`
 - "这个页面 AI 味太重了，帮我按 CRAP 和 8pt 栅格重构一下视觉层级。" → `ui-taste-elevation`
 - "帮我用单文件 HTML5 Canvas 做一个 60fps 的产品宣传片动效。" → `code-video-generator`
+- "帮我用 Windows 原生桌面控制工具操作微信或本地桌面软件，不要弹窗抢焦点。" → `computer-use-lite`
 
 ## Guardrails
 

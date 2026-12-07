@@ -26,6 +26,7 @@ project-compass (Router) — identifies the stage and routes to the right skill
     ├── deep-research      — multi-platform deep research orchestrator (Agent-Reach + flash scouts)
     ├── ui-taste-elevation — starter CRAP + 8pt UI taste guide (Pro on SkillPay)
     ├── code-video-generator — starter code-driven 60fps HTML5 motion spec (Pro on SkillPay)
+    ├── computer-use-lite  — Windows native dual-engine desktop MCP server & CLI (UIA + WinRT OCR + V3 fast-loop)
     └── ...                — routes to external skills (grill-me, tdd, diagnose, etc.)
 ```
 
@@ -50,6 +51,7 @@ project-compass (Router) — identifies the stage and routes to the right skill
 | [deep-research](deep-research/SKILL.md) | Multi-platform deep research orchestrator — splits queries, runs parallel flash/Hydrogen scouts with mandatory deep reading, cross-verifies gaps, and delivers structured reports |
 | [ui-taste-elevation](ui-taste-elevation/SKILL.md) | Starter UI taste guide — applies CRAP principles, 8pt spacing rhythm, and AI-slop cleanup (Pro themes & blind Critic on SkillPay) |
 | [code-video-generator](code-video-generator/SKILL.md) | Starter code-driven motion spec — deterministic single-file HTML5 Canvas animations with delta-time & zero-GC rules (Pro 60fps HTML master on SkillPay) |
+| [computer-use-lite](computer-use-lite/SKILL.md) | Windows native desktop dual-engine MCP & CLI — cached UIA tree, WinRT OCR vision, pre-click background UIA probe, and local millisecond `vision_fast_run` loop ([Quick Start](computer-use-lite/README.md)) |
 
 ## Installation
 
@@ -117,6 +119,7 @@ Invoke skills via slash commands in Claude Code:
 - `/deep-research` — orchestrate multi-platform deep research with concurrent flash/Hydrogen scouts and structured reports
 - `/ui-taste-elevation` — elevate UI visual hierarchy using CRAP and 8pt grid starter rules
 - `/code-video-generator` — build deterministic single-file HTML5 Canvas motion graphics
+- `/computer-use-lite` — control Windows native desktop apps safely via the bundled UIA + WinRT OCR MCP server
 
 ## Project Structure
 

@@ -25,6 +25,7 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
     ├── deep-research      — 多平台并发深度调研编排器（Agent-Reach + 轻量侦察兵）
     ├── ui-taste-elevation — UI 审美品位基础规范（MIT 入门版；多主题与盲审 Pro 版见 SkillPay）
     ├── code-video-generator — 代码驱动动态视频基础规范（MIT 入门版；完整 60fps 母带模板 Pro 版见 SkillPay）
+    ├── computer-use-lite  — Windows 原生桌面双引擎 MCP & CLI（UIA 缓存 + WinRT OCR 视觉 + V3 本地毫秒级闭环）
     └── ...                — 路由到外部技能（grill-me、tdd、diagnose 等）
 ```
 
@@ -48,6 +49,7 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
 | [deep-research](../deep-research/SKILL.md) | 多平台深度调研编排器 — 高思考拆解子维度，并发调度轻量侦察兵深读网页与社媒，交叉验真并输出结构化报告 |
 | [ui-taste-elevation](../ui-taste-elevation/SKILL.md) | UI 审美品位基础规范 — CRAP 四大原则、8pt 留白语法与去 AI 味基础约束（Pro 版含多主题 Token 与盲审门禁） |
 | [code-video-generator](../code-video-generator/SKILL.md) | 代码驱动型视频基础规范 — 单文件 HTML5 Canvas 零 GC 与帧率解耦动画架构（Pro 版含可导出 60fps 母带模板） |
+| [computer-use-lite](../computer-use-lite/SKILL.md) | Windows 原生桌面双引擎控制工具 — 缓存 UIA 控件树、WinRT OCR 视觉、点击前后台探测与本地毫秒级小脑闭环 `vision_fast_run`（含完整 MCP 源码，[使用文档](../computer-use-lite/README.md)） |
 
 ## 安装
 
@@ -104,6 +106,7 @@ python scripts/install_rules.py --client agents        # ./AGENTS.md
 - `/deep-research` — 多平台并发深度调研（高思考拆解 + flash 侦察兵深读 + 交叉验真 + 结构化报告）
 - `/ui-taste-elevation` — 按 CRAP 与 8pt 栅格基础规范审查或重构前端 UI
 - `/code-video-generator` — 按零 GC 与帧率解耦规范生成单文件 HTML5 动态视频
+- `/computer-use-lite` — 通过本地常驻 UIA + WinRT OCR MCP 服务安全控制 Windows 原生桌面软件
 
 ## 项目结构
 

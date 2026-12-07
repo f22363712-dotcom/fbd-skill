@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>cu 自动化浏览器 · 请在此登录</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #0f172a;
+        color: #e2e8f0;
+        font:
+          15px / 1.75 "Segoe UI",
+          "Microsoft YaHei",
+          system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 44rem;
+        padding: 3rem 2rem;
+      }
+      h1 {
+        margin: 0 0 0.4rem;
+        font-size: 1.6rem;
+        color: #f8fafc;
+      }
+      .lede {
+        margin: 0 0 2rem;
+        padding-left: 0.9rem;
+        border-left: 3px solid #38bdf8;
+        color: #7dd3fc;
+      }
+      ol {
+        margin: 0;
+        padding-left: 1.4rem;
+      }
+      li {
+        margin-bottom: 1rem;
+      }
+      code {
+        padding: 0.1rem 0.4rem;
+        border-radius: 4px;
+        background: #1e293b;
+        color: #fca5a5;
+        font-family: Consolas, "Cascadia Mono", monospace;
+        font-size: 0.9em;
+      }
+      footer {
+        margin-top: 2.5rem;
+        padding-top: 1rem;
+        border-top: 1px solid #1e293b;
+        color: #64748b;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>这是「自动化浏览器」</h1>
+      <p class="lede">
+        不是你日常用的那个 Edge。两个窗口都叫「个人」，从外观上分不出来——认这个页面就对了。
+      </p>
+
+      <ol>
+        <li>
+          <strong>在这个窗口里登录</strong>需要自动化的网站（X、招聘网站等）。登录态保存在自动化专用的配置目录里，之后每次运行都会复用，不用重复登录。
+        </li>
+        <li>
+          登录完就可以不管它了。这个窗口<strong>不会自动关闭</strong>，也不需要你保持打开——关掉之后下次运行会重新启动，登录仍在。
+        </li>
+        <li>
+          不要删除
+          <code>%LOCALAPPDATA%\computer-use-lite\edge-profile</code>
+          ——那是登录态的存放位置，删了就得重新登录一次。
+        </li>
+      </ol>
+
+      <footer>
+        computer-use-lite 的 web 后端在启动这个浏览器时打开本页，只用于让人认出窗口；浏览器已经在运行时不会再打开它。
+      </footer>
+    </main>
+  </body>
+</html>

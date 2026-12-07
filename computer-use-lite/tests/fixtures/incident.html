@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>cu incident fixture</title></head>
+<body>
+  <h1>简历编辑</h1>
+
+  <!-- The exact false-positive strings measured on a real tree: a status banner
+       whose meaning is the OPPOSITE of danger, and a timestamp label. Neither
+       may be armed by the danger gate. -->
+  <div id="banner">尚未提交</div>
+  <div id="saved">提交时间：2026-09-24 10:00</div>
+
+  <label for="city">面试城市</label>
+  <input id="city" aria-label="面试城市">
+
+  <ul>
+    <li><button type="button" class="fill">北京</button></li>
+    <li><button type="button" class="fill">上海</button></li>
+  </ul>
+
+  <input type="password" aria-label="密码" value="hunter2-secret">
+
+  <!-- Shifting the DOM above the submit button is what a positional index
+       cannot survive. -->
+  <button id="shift" type="button">插入空白行</button>
+  <button id="submit" type="button">提交简历</button>
+  <div id="status"></div>
+
+  <script>
+    window.__submits = 0;
+    window.__otherClicks = 0;
+    window.__navigations = 0;
+
+    document.getElementById('shift').addEventListener('click', () => {
+      for (let i = 0; i < 5; i++) {
+        const d = document.createElement('div');
+        d.className = 'filler';
+        d.textContent = '填充行 ' + i;
+        d.addEventListener('click', () => { window.__otherClicks++; });
+        document.body.insertBefore(d, document.body.firstChild);
+      }
+    });
+
+    document.getElementById('submit').addEventListener('click', () => {
+      window.__submits++;
+      document.getElementById('status').textContent = '已提交 ' + window.__submits;
+    });
+
+    document.body.addEventListener('click', (e) => {
+      if (e.target.id !== 'submit' && e.target.id !== 'shift') {
+        window.__otherClicks++;
+      }
+    });
+  </script>
+</body>
+</html>

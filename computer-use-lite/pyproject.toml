@@ -1,0 +1,17 @@
+[project]
+name = "computer-use-lite"
+version = "0.1.0"
+description = "Windows native dual-engine computer-use MCP server & CLI (UIA + WinRT OCR/Vision + V3 fast-loop)"
+requires-python = ">=3.11"
+dependencies = ["uiautomation", "comtypes", "pillow", "mcp"]
+
+[project.optional-dependencies]
+web = ["playwright"]
+dev = ["pytest", "playwright"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100

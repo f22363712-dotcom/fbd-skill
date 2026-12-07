@@ -16,3 +16,7 @@ yarn-error.log*
 
 # CodeGraph local index
 .codegraph/
+
+# Python test caches & local eval outputs
+.pytest_cache/
+computer-use-lite/evals/reports/

@@ -17,7 +17,8 @@
     {"name": "memory-dreaming", "source": "memory-dreaming"},
     {"name": "deep-research", "source": "deep-research"},
     {"name": "ui-taste-elevation", "source": "ui-taste-elevation"},
-    {"name": "code-video-generator", "source": "code-video-generator"}
+    {"name": "code-video-generator", "source": "code-video-generator"},
+    {"name": "computer-use-lite", "source": "computer-use-lite"}
   ],
   "external_route_targets": [
     "autonomous-agent",
