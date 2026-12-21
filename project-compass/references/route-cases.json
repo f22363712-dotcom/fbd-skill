@@ -38,5 +38,13 @@
   {
     "request": "Run Dreaming memory consolidation to prune stale project memory notes and promote recurring pitfalls into tests.",
     "expected_route": "memory-dreaming"
+  },
+  {
+    "request": "Offload this repository architecture audit to Gemini App MCP while keeping local code edits and tests in Antigravity.",
+    "expected_route": "gemini"
+  },
+  {
+    "request": "Run a Gemini App MCP Deep Research synthesis combining web sources and locally collected notes.",
+    "expected_route": "gemini-research"
   }
 ]

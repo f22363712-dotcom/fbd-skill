@@ -27,6 +27,8 @@ project-compass (Router) — identifies the stage and routes to the right skill
     ├── ui-taste-elevation — starter CRAP + 8pt UI taste guide (Pro on SkillPay)
     ├── code-video-generator — starter code-driven 60fps HTML5 motion spec (Pro on SkillPay)
     ├── computer-use-lite  — Windows native dual-engine desktop MCP server & CLI (UIA + WinRT OCR + V3 fast-loop)
+    ├── gemini             — Antigravity local hands + Gemini App MCP reasoning brain (cross-review & audits)
+    ├── gemini-research    — Antigravity collector + Gemini App MCP Deep Research & NotebookLM synthesis
     └── ...                — routes to external skills (grill-me, tdd, diagnose, etc.)
 ```
 
@@ -52,6 +54,8 @@ project-compass (Router) — identifies the stage and routes to the right skill
 | [ui-taste-elevation](ui-taste-elevation/SKILL.md) | Starter UI taste guide — applies CRAP principles, 8pt spacing rhythm, and AI-slop cleanup (Pro themes & blind Critic on SkillPay) |
 | [code-video-generator](code-video-generator/SKILL.md) | Starter code-driven motion spec — deterministic single-file HTML5 Canvas animations with delta-time & zero-GC rules (Pro 60fps HTML master on SkillPay) |
 | [computer-use-lite](computer-use-lite/SKILL.md) | Windows native desktop dual-engine MCP & CLI — cached UIA tree, WinRT OCR vision, pre-click background UIA probe, and local millisecond `vision_fast_run` loop ([Quick Start](computer-use-lite/README.md)) |
+| [gemini](gemini/SKILL.md) | Engineering routing skill — pairs Antigravity local file/test/browser hands with `gemini-app` MCP dual-model cross-review, architecture verdicts, security audits, and UI triage |
+| [gemini-research](gemini-research/SKILL.md) | Research routing skill — routes web-heavy synthesis, Deep Research, NotebookLM grounding, and locally collected sources through `gemini-app` MCP with strict citation & polling guardrails |
 
 ## Installation
 
@@ -120,6 +124,8 @@ Invoke skills via slash commands in Claude Code:
 - `/ui-taste-elevation` — elevate UI visual hierarchy using CRAP and 8pt grid starter rules
 - `/code-video-generator` — build deterministic single-file HTML5 Canvas motion graphics
 - `/computer-use-lite` — control Windows native desktop apps safely via the bundled UIA + WinRT OCR MCP server
+- `/gemini` — offload heavy engineering analysis and audits to Gemini App MCP while editing/testing locally
+- `/gemini-research` — run Deep Research, grounded web synthesis, or NotebookLM research via Gemini App MCP
 
 ## Project Structure
 
