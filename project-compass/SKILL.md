@@ -58,6 +58,7 @@ Use this decision table:
 
 **Research & investigate:**
 - Needs multi-platform deep research, cross-source verification, or a structured investigation report across public web and social/video channels → `deep-research`
+- Wants Gemini App MCP deep research, Google Search grounded cross-review, NotebookLM synthesis, or local/browser-collected source synthesis → `gemini-research`
 
 **Design & media:**
 - Needs UI visual taste elevation, CRAP spatial hierarchy, 8pt spacing, or AI-slop cleanup → `ui-taste-elevation`
@@ -78,6 +79,7 @@ Use this decision table:
 - Needs a repeatable SOP for a multi-step workflow → `sop-creator`
 - Wants to initialize project file-system progressive memory or run out-of-band Dreaming memory consolidation (prune stale notes, merge, promote pitfalls into code/skills) → `memory-dreaming`
 - Needs Windows native desktop GUI automation (UIA control tree, WinRT OCR vision, or millisecond local fast-loop MCP for WeChat/Office/Electron apps) → `computer-use-lite`
+- Wants to offload heavy engineering analysis, architecture verdicts, security audits, or visual UI triage to Gemini App MCP while keeping local edits and tests in Antigravity → `gemini`
 
 **Refactor & improve:**
 - Has working code but architecture or design quality needs improvement → `improve-codebase-architecture`
@@ -152,6 +154,8 @@ Examples of non-matching requests: tiny one-line edits, asking about tooling unr
 - "这个页面 AI 味太重了，帮我按 CRAP 和 8pt 栅格重构一下视觉层级。" → `ui-taste-elevation`
 - "帮我用单文件 HTML5 Canvas 做一个 60fps 的产品宣传片动效。" → `code-video-generator`
 - "帮我用 Windows 原生桌面控制工具操作微信或本地桌面软件，不要弹窗抢焦点。" → `computer-use-lite`
+- "把这几个代码目录交给 Gemini App MCP 做双模型架构/安全盲审，拿到方案后再在本地改代码并跑测试。" → `gemini`
+- "用 Gemini App MCP 跑一轮 Deep Research 或结合本地/浏览器抓到的资料输出带来源的深度调研报告。" → `gemini-research`
 
 ## Guardrails
 

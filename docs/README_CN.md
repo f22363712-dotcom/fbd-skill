@@ -26,6 +26,8 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
     ├── ui-taste-elevation — UI 审美品位基础规范（MIT 入门版；多主题与盲审 Pro 版见 SkillPay）
     ├── code-video-generator — 代码驱动动态视频基础规范（MIT 入门版；完整 60fps 母带模板 Pro 版见 SkillPay）
     ├── computer-use-lite  — Windows 原生桌面双引擎 MCP & CLI（UIA 缓存 + WinRT OCR 视觉 + V3 本地毫秒级闭环）
+    ├── gemini             — Antigravity 本地手脚 + Gemini App MCP 重算力大脑（双模型交叉盲审/架构/安全）
+    ├── gemini-research    — Antigravity 采集 + Gemini App MCP 深度调研与 NotebookLM 综合
     └── ...                — 路由到外部技能（grill-me、tdd、diagnose 等）
 ```
 
@@ -50,6 +52,8 @@ project-compass (路由层) — 识别阶段 → 路由到最佳技能
 | [ui-taste-elevation](../ui-taste-elevation/SKILL.md) | UI 审美品位基础规范 — CRAP 四大原则、8pt 留白语法与去 AI 味基础约束（Pro 版含多主题 Token 与盲审门禁） |
 | [code-video-generator](../code-video-generator/SKILL.md) | 代码驱动型视频基础规范 — 单文件 HTML5 Canvas 零 GC 与帧率解耦动画架构（Pro 版含可导出 60fps 母带模板） |
 | [computer-use-lite](../computer-use-lite/SKILL.md) | Windows 原生桌面双引擎控制工具 — 缓存 UIA 控件树、WinRT OCR 视觉、点击前后台探测与本地毫秒级小脑闭环 `vision_fast_run`（含完整 MCP 源码，[使用文档](../computer-use-lite/README.md)） |
+| [gemini](../gemini/SKILL.md) | 工程主路由技能 — Antigravity 负责本地读写改测与抓页，`gemini-app` MCP 负责双模型交叉盲审、架构裁决、安全审计与视觉走查 |
+| [gemini-research](../gemini-research/SKILL.md) | 调研主路由技能 — 通过 `gemini-app` MCP 承担 Deep Research、Google Search 交叉综合、NotebookLM 问答与本地采集资料综合 |
 
 ## 安装
 
@@ -107,6 +111,8 @@ python scripts/install_rules.py --client agents        # ./AGENTS.md
 - `/ui-taste-elevation` — 按 CRAP 与 8pt 栅格基础规范审查或重构前端 UI
 - `/code-video-generator` — 按零 GC 与帧率解耦规范生成单文件 HTML5 动态视频
 - `/computer-use-lite` — 通过本地常驻 UIA + WinRT OCR MCP 服务安全控制 Windows 原生桌面软件
+- `/gemini` — 本地手脚收集改测 + `gemini-app` MCP 承担重算力工程分析与盲审
+- `/gemini-research` — 通过 `gemini-app` MCP 执行 Deep Research、带来源网页综合与 NotebookLM 联合调研
 
 ## 项目结构
 
